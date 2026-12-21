@@ -25,4 +25,4 @@
 
   I'm a red teamer, bug bounty hunter, independent security researcher.
 
-  I like to break things, found what no one has found, C and linux, backend development and notice patterns.
+  I like breaking things, discovering what no one else has discovered, working with C and Linux, developing back-end systems, and identifying patterns.
