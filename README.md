@@ -23,6 +23,6 @@
 
 <br>
 
-  I'm Joyce, a red teamer, bug bounty hunter, independent security researcher.
+  I'm a red teamer, bug bounty hunter, independent security researcher.
 
   I like to break things, found what no one has found, C and linux, backend development and notice patterns.
